@@ -8,13 +8,23 @@
 # 1.3. General Pictures
 # 1.4. Dimensions
 ## 1.4.1. Overall dimensions
-## 1.4.2. Wall-mounted display and sensor dimensions
-## 1.4.3. Interaction area dimensions
-## 1.4.4.Technical room dimensions
+265 x 150 cm, height 250 cm
+
+## 1.4.2. Detailed drawings
+
 # 1.5. Technical Description
 ## 1.5.1. General technical description
 ## 1.5.2. Work- and Data- Flows
 ## 1.5.3. Components
+
+The subject of the order is the delivery of the Proteus 3.5 multimedia exhibit composed of:
+1. Enclosures and scenography for the exhibit - a tunnel made of HPL boards and stainless steel metal plates
+2. Computer workstation - a PC controlling the exhibit
+3. 32-inch monitor (Samsung, LU32J590UQRXEN) for the technical service of the exhibit
+4. 85-inch monitor
+5. 5 pieces of wristbands with EEG Muse 2 sensors
+6. 5 pieces of Muse S EEG headbands
+
 ### 1.5.3.1. Hardware
 computer station:
 - type ASUS ProArt Station PD5
@@ -53,6 +63,7 @@ Materials:
 - HPL boards in black color compliant with RAL 9005
 - Stainless steel polished bent and flat (Emboss Bump)
 - Substructure made of fire-resistant boards
+
 ## 1.5.4. Assembly
 ## 1.5.5. Packing
 ## 1.5.6. Conception / Production History
