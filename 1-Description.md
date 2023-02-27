@@ -1,23 +1,23 @@
 # 1.1. Artistic Description
 ## 1.1.1. Title
 ## 1.1.2. Subtitle
-1.1.3. Text:](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#113-text)
-[1.2. Curatorial Text and cartels](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#12-curatorial-text-and-cartels)
-[1.2.1. Catalog text](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#121-catalog-text)
-[1.2.2. Cartel text](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#122-cartel-text)
-[1.3. General Pictures](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#13-general-pictures)
-[1.4. Dimensions](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#14-dimensions)
-[1.4.1. Overall dimensions](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#141-overall-dimensions)
-[1.4.2. Wall-mounted display and sensor dimensions](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#142-wall-mounted-display-and-sensor-dimensions)
-[1.4.3. Interaction area dimensions](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#143-interaction-area-dimensions)
-[1.4.2.Technical room dimensions](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#142technical-room-dimensions)
-[1.5. Technical Description](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#15-technical-description)
-[1.5.1. General technical description](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#151-general-technical-description)
-[1.5.2. Work- and Data- Flows](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#152-work--and-data--flows)
-[1.5.3. Components](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#153-components)
-[1.5.3.1. Hardware](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#1531-hardware)
-[1.5.3.2. Software](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#1532-software)
-[1.5.4. Assembly](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#154-assembly)
-[1.5.5. Packing](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#155-packing)
-[1.5.6. Conception / Production History](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#156-conception--production-history)
-[1.5.7. Credits](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#157-credits)
+## 1.1.3. Text
+# 1.2. Curatorial Text and cartels
+## 1.2.1. Catalog text
+## 1.2.2. Cartel text
+# 1.3. General Pictures
+# 1.4. Dimensions
+## 1.4.1. Overall dimensions
+## 1.4.2. Wall-mounted display and sensor dimensions
+## 1.4.3. Interaction area dimensions
+## 1.4.4.Technical room dimensions
+# 1.5. Technical Description](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#15-technical-description)
+## 1.5.1. General technical description
+## 1.5.2. Work- and Data- Flows
+## 1.5.3. Components
+### 1.5.3.1. Hardware
+### 1.5.3.2. Software
+## 1.5.4. Assembly
+## 1.5.5. Packing
+## 1.5.6. Conception / Production History
+## 1.5.7. Credits
