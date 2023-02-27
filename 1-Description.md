@@ -11,7 +11,7 @@
 ## 1.4.2. Wall-mounted display and sensor dimensions
 ## 1.4.3. Interaction area dimensions
 ## 1.4.4.Technical room dimensions
-# 1.5. Technical Description](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#15-technical-description)
+# 1.5. Technical Description
 ## 1.5.1. General technical description
 ## 1.5.2. Work- and Data- Flows
 ## 1.5.3. Components
