@@ -29,7 +29,7 @@ The subject of the order is the delivery of the Proteus 3.5 multimedia exhibit c
 computer station:
 - type ASUS ProArt Station PD5
 - Processor Intel Core i9-11900
-- Grafic card NVidia GeForce RTX 3070, 8 GB
+- Graphic card NVidia GeForce RTX 3070, 8 GB
 - Disc HDD 2000 GB
 - 32GB DDR4 RAM
 - Windows 11 Pro
@@ -49,14 +49,17 @@ computer station:
 - Contrast 4000: 1
 - luminace 500 nits (cd/m2)
 
-Muse 2 EEG and Muse S EEG:
+Muse 2 EEG and Muse S EEG: https://choosemuse.com/muse-2/ https://choosemuse.com/muse-s/
 - built-in Li-Ion battery designed for continuous operation for 5 hours
 - connection via Bluetooth 4.2
 - microUSB port
 
+Both EEG devices have a custom Bluetooth dongle that allows for fluent communication with the PC computer. 
 ### 1.5.3.2. Software
-- software TouchDesigner, license Edu
-- software TeamViewer - remote monitoring capability
+- software TouchDesigner, version 2022.26590, license Edu
+- software TeamViewer version ......- remote monitoring capability
+- python......
+
 ### 1.5.3.3. Portal
 Housing with external dimensions 265 x 150 cm, height 250 cm
 Materials:
