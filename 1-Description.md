@@ -1,7 +1,7 @@
-### 1.1. Artistic Description¨
+# 1.1. Artistic Description
 ## 1.1.1. Title
-[1.1.2. Subtitle](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#112-subtitle)
-[1.1.3. Text:](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#113-text)
+## 1.1.2. Subtitle
+1.1.3. Text:](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#113-text)
 [1.2. Curatorial Text and cartels](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#12-curatorial-text-and-cartels)
 [1.2.1. Catalog text](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#121-catalog-text)
 [1.2.2. Cartel text](https://github.com/TheComputationalMonkeys/proteus30/wiki/1-Description#122-cartel-text)
