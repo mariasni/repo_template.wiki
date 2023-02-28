@@ -55,6 +55,7 @@ Muse 2 EEG and Muse S EEG: https://choosemuse.com/muse-2/ https://choosemuse.com
 - microUSB port
 
 Both EEG devices have a custom Bluetooth dongle that allows for fluent communication with the PC computer. 
+
 ### 1.5.3.2. Software
 - software TouchDesigner, version 2022.26590, license Edu
 - software TeamViewer version ......- remote monitoring capability
@@ -68,6 +69,10 @@ Materials:
 - Substructure made of fire-resistant boards
 
 ## 1.5.4. Assembly
-## 1.5.5. Packing
+Proper installment of the muse S: [link](http://url8538.choosemuse.com/ls/click?upn=1-2BuHlnqflXOWdO19MEOTX1XfD49Xek8bslw39zsq9-2F5gYsBCUmIRxlCpp5aYLL-2Fsduj0w2xlghSec1Z-2FJbCEGmRqNWwITcXm0ICzWyewROJJ4tPuQ32DOHntdRpaUasnKe1f_QsvatHDSeZ0R8fI367g2AGifCBRa7MsJUaYgoNX-2BlnPgOHik52hnaYq14jp67uuACdoiElLovF3wRear8CEcvZC6Tgz2JaaNyE7ZZa8CKMjuE1SROnOumLnRNjW9pRKKoeO9B2eTueWbHcfHRvlN7vNPKNTn34S2HYStAYnzQkuyBLOCh0RLlAjSHeYB38vR8TyxWVzTIIPTjihK4Lv98g-3D-3D)
+
+Proper installment of the muse 2: [link](http://url8538.choosemuse.com/ls/click?upn=1-2BuHlnqflXOWdO19MEOTX1XfD49Xek8bslw39zsq9-2F5gYsBCUmIRxlCpp5aYLL-2Fsduj0w2xlghSec1Z-2FJbCEGv4CUWzCgKNuVwoeQMNJnP5OVYYhK4nBlo9dmtl98Ai0J6UE_QsvatHDSeZ0R8fI367g2AGifCBRa7MsJUaYgoNX-2BlnPgOHik52hnaYq14jp67uuA6sv6j6lvcaeIAXi0SWxKlVrMfmK9tgVJZBSrzsk47OAAiFidNVOBNN2vx0iJlYEuDNcyJ1CBIdg3YDjUhhdG3k4C-2BZVqxXK9iwG4UvDLj5W-2Fes-2Fg7Obl5b74pQI0ul5AZgFxCpzrf8oe4ASk7AH0LA-3D-3D)
+
+## 1.5.5. Packaging
 ## 1.5.6. Conception / Production History
 ## 1.5.7. Credits
